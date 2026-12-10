@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="RStJVOtCy2s7-WsC255X">
-    <mxGraphModel dx="1049" dy="464" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1839" dy="814" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -113,16 +113,40 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="nRrW-crbmG2W7Mkat_h--32" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;" value="start" vertex="1">
-          <mxGeometry height="60" width="100" x="1270" y="20" as="geometry" />
+          <mxGeometry height="60" width="100" x="1035" y="20" as="geometry" />
         </mxCell>
         <mxCell id="nRrW-crbmG2W7Mkat_h--36" edge="1" parent="1" source="nRrW-crbmG2W7Mkat_h--33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nRrW-crbmG2W7Mkat_h--35" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="nRrW-crbmG2W7Mkat_h--33" parent="1" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;" value="input , pet Id , vet ,date,slot,service&amp;nbsp;" vertex="1">
-          <mxGeometry height="60" width="330" x="1155" y="130" as="geometry" />
+          <mxGeometry height="60" width="330" x="920" y="140" as="geometry" />
         </mxCell>
-        <mxCell id="nRrW-crbmG2W7Mkat_h--35" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;" value="" vertex="1">
-          <mxGeometry height="100" width="185" x="1227.5" y="240" as="geometry" />
+        <mxCell id="5mPEYVxpmFjFqwpWUESo-2" edge="1" parent="1" source="nRrW-crbmG2W7Mkat_h--35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="5mPEYVxpmFjFqwpWUESo-1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5mPEYVxpmFjFqwpWUESo-4" edge="1" parent="1" source="nRrW-crbmG2W7Mkat_h--35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="5mPEYVxpmFjFqwpWUESo-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nRrW-crbmG2W7Mkat_h--35" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;" value="pat registered?" vertex="1">
+          <mxGeometry height="80" width="149.99" x="1010.01" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="5mPEYVxpmFjFqwpWUESo-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;roundedPerimeter=1;" value="return: pet not found" vertex="1">
+          <mxGeometry height="50" width="185" x="1275" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="5mPEYVxpmFjFqwpWUESo-6" edge="1" parent="1" source="5mPEYVxpmFjFqwpWUESo-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="5mPEYVxpmFjFqwpWUESo-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5mPEYVxpmFjFqwpWUESo-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;roundedPerimeter=1;" value="set duration = 30 minutes" vertex="1">
+          <mxGeometry height="50" width="174.99" x="997.51" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="5mPEYVxpmFjFqwpWUESo-8" edge="1" parent="1" source="5mPEYVxpmFjFqwpWUESo-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="5mPEYVxpmFjFqwpWUESo-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5mPEYVxpmFjFqwpWUESo-5" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;rounded=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;roundedPerimeter=1;" value="check_vet_availability()" vertex="1">
+          <mxGeometry height="50" width="185" x="992.5" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="5mPEYVxpmFjFqwpWUESo-7" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;rounded=1;absoluteArcSize=1;arcSize=0;strokeWidth=2;roundedPerimeter=1;" value="vet available?" vertex="1">
+          <mxGeometry height="80" width="149.99" x="1010.01" y="540" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
